@@ -1,9 +1,8 @@
-
 name: APK
 on:
 push:
 workflow_dispatch:
-jobs:
+​jobs:
 build:
 runs-on: ubuntu-latest
 steps:
@@ -25,4 +24,3 @@ run: gradle assembleDebug --no-daemon
 with:
 name: klavye-apk
 path: app/build/outputs/apk/debug/
-
